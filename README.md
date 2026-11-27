@@ -25,12 +25,24 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 
 ### [架空のカフェの紹介Webサイト](https://github.com/itc-s25002/WebExtention_kouki/tree/main/kadai)
 
-- 概要
-  一年次に作成した架空のカフェ「Kakihana」を紹介するWebページです。
-- 使用技術
-  HTML CSS
+<details>
+
+### 概要
+
+- 一年次に作成した架空のカフェ「Kakihana」を紹介するWebページです。
+
+### 使用技術
+
+- HTML
+- CSS
+
+</details>
 
 ### [日記アプリ](https://diary-app-weld-sigma.vercel.app/)
+
+[github](https://github.com/itc-s25002/DiaryApp)
+
+<details>
 
 #### 概要
 
@@ -44,6 +56,7 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 - Supabase (作成した日記の内容、日時、IDを保存)
 - Vercel
 
+</details>
 画面設計書をREADMEに追記
 https://github.com/itc-s25002/SF6MiniTraining
 メールアドレス s25002@std.it-college.ac.jp
