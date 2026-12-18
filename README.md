@@ -32,9 +32,9 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 - 一年次に作成した架空のカフェ「Kakihana」を紹介するWebページです。
 
 ### 実装画面
-![Uploading /home/s25002/Pictures/Screenshots/cafekakihanaHome.png…]()
-![Uploading /home/s25002/Pictures/Screenshots/cafekakihanaShopping.png]()
-![Uploading /home/s25002/Pictures/Screenshots/cafekakihanaContact.png]()
+![home] (/home/s25002/Pictures/Screenshots/cafekakihanaHome.png)
+![shopping] (/home/s25002/Pictures/Screenshots/cafekakihanaShopping.png)
+![contact] (/home/s25002/Pictures/Screenshots/cafekakihanaContact.png)
 
 
 ### 使用技術
