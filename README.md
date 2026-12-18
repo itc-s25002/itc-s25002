@@ -52,7 +52,7 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 
 #### 概要
 
-- その日あった出来事を日記に残せるアプリです
+- その日あった出来事を日記に残せるWebアプリです
   [github](https://github.com/itc-s25002/DiaryApp)
 
   
@@ -66,6 +66,12 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 - Vercel
 
 </details>
+
+### SF6minitraining
 画面設計書をREADMEに追記
+<details>
+### 概要
+- ストリートファイター６で頻発する場面の対応力を上げるWebアプリ
 https://github.com/itc-s25002/SF6MiniTraining
+</details>
 メールアドレス s25002@std.it-college.ac.jp
