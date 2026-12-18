@@ -41,13 +41,13 @@ Webアプリケーションの開発に興味があり、HTMLやJavascriptなど
 ### [日記アプリ](https://diary-app-weld-sigma.vercel.app/)
 (supabaseの1週間アクセスがないとプロジェクトが一時停止になる仕様により正常に動作しない可能性あり)
 
-[github](https://github.com/itc-s25002/DiaryApp)
 
 <details>
 
 #### 概要
 
 - その日あった出来事を日記に残せるアプリです
+  [github](https://github.com/itc-s25002/DiaryApp)
 
 #### 使用技術
 
